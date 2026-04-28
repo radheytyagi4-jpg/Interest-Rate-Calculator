@@ -1,0 +1,1 @@
+(()=>{var r={435(r){r.exports={calculate:function(r,e,t,a){return r=Number(r),e=Number(e),t=Number(t),isNaN(r)||isNaN(e)||isNaN(t)||r<=0||e<=0||t<=0?null:(u="simple"===a?r*e*t/100:r*Math.pow(1+e/100,t)-r,Math.round(100*u)/100);var u}}}},e={};!function t(a){var u=e[a];if(void 0!==u)return u.exports;var o=e[a]={exports:{}};return r[a](o,o.exports,t),o.exports}(435)})();
